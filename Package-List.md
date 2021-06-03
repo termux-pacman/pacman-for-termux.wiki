@@ -13,6 +13,7 @@ This list also includes replacement for unsupported packages.
 
 ## Unsupported:
   * pacman
+  * glibc
 
 ## Substitutes:
-  * There is nothing here yet :P
+  * [pacman-for-termux](https://github.com/Maxython/pacman-for-termux)
