@@ -14,6 +14,11 @@ This list also includes replacement for unsupported packages.
 ## Unsupported:
   * pacman
   * glibc
+  * bash
+  * zlib
+  * ncurses
 
 ## Substitutes:
   * [pacman-for-termux](https://github.com/Maxython/pacman-for-termux)
+  * [glibc-ft](https://github.com/Maxython/arch-packages-for-termux/tree/main/glibc)
+  * [zlib-ft](https://github.com/Maxython/arch-packages-for-termux/tree/main/zlib)
