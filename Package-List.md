@@ -22,3 +22,4 @@ This list also includes replacement for unsupported packages.
   * [pacman-for-termux](https://github.com/Maxython/pacman-for-termux)
   * [glibc-ft](https://github.com/Maxython/arch-packages-for-termux/tree/main/glibc)
   * [zlib-ft](https://github.com/Maxython/arch-packages-for-termux/tree/main/zlib)
+  * [ncurses-ft](https://github.com/Maxython/arch-packages-for-termux/tree/main/ncurses)
