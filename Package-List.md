@@ -17,6 +17,7 @@ This list also includes replacement for unsupported packages.
   * bzip2
   * curl
   * glibc
+  * gpgme
   * libarchive
   * libgpg-error
   * libnghttp2
@@ -33,6 +34,7 @@ This list also includes replacement for unsupported packages.
   * [bzip2](https://github.com/Maxython/arch-packages-for-termux/tree/main/bzip2)
   * [curl](https://github.com/Maxython/arch-packages-for-termux/tree/main/curl)
   * [glibc](https://github.com/Maxython/arch-packages-for-termux/tree/main/glibc)
+  * [gpgme](https://github.com/Maxython/arch-packages-for-termux/tree/main/gpgme)
   * [libarchive](https://github.com/Maxython/arch-packages-for-termux/tree/main/libarchive)
   * [libgpg-error](https://github.com/Maxython/arch-packages-for-termux/tree/main/libgpg-error)
   * [libnghttp2](https://github.com/Maxython/arch-packages-for-termux/tree/main/libnghttp2)
