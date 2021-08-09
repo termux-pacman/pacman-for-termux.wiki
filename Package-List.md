@@ -27,6 +27,7 @@ This list also includes replacement for unsupported packages.
   * openssl
   * xz
   * zlib
+  * talloc
 
 ## Substitutes:
   * [pacman-for-termux](https://github.com/Maxython/pacman-for-termux)
