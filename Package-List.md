@@ -13,7 +13,6 @@ This list also includes replacement for unsupported packages.
 
 ## Unsupported:
   * pacman
-  * bash
   * bzip2
   * curl
   * glibc
@@ -31,7 +30,6 @@ This list also includes replacement for unsupported packages.
 
 ## Substitutes:
   * [pacman-for-termux](https://github.com/Maxython/pacman-for-termux)
-  * [bash](https://github.com/Maxython/arch-packages-for-termux/tree/main/bash)
   * [bzip2](https://github.com/Maxython/arch-packages-for-termux/tree/main/bzip2)
   * [curl](https://github.com/Maxython/arch-packages-for-termux/tree/main/curl)
   * [glibc](https://github.com/Maxython/arch-packages-for-termux/tree/main/glibc)
